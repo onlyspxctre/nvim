@@ -39,7 +39,7 @@ return {
             -- shit languages
             vim.lsp.enable('jdtls')
             vim.lsp.enable('pyright')
-            vim.lsp.enable('ts_ls')
+            vim.lsp.enable('tsc')
         end
     }
 }
